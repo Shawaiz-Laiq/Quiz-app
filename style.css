@@ -1,0 +1,400 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-image: linear-gradient(to right, rgb(172, 98, 236),   rgb(1, 119, 255));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+}
+
+   /*                                   first page                                     */
+
+.box {
+    width: 280px;
+    height: 450px;
+    border: 2px solid rgba(128, 128, 128, 0.774);
+    border-radius: 20px;
+    background-color: rgb(142 136 225);
+    box-shadow: #3d4f5f -20px 19px 20px 0;
+    padding: 30px;
+}
+
+.box h1 {
+   margin: 60px 0px 60px 64px;
+}
+
+.box input , .box button {
+    padding: 15px;
+    margin-bottom: 15px;
+    width: 246px;
+    font-size: 1em;
+    background-color: #e1d1d1;
+    border-radius: 20px;
+    border: 1px;
+}
+
+.box button {
+    width: 272px;
+    background-color: #a038cb;
+    cursor: pointer;
+}
+
+.box  {
+    text-decoration: none;
+    color: black;
+}
+
+.box a {
+    text-decoration: none;
+    color: #d8d8d8;
+    padding-left: 66px;
+}
+
+
+.hidden {
+    display: none;
+}
+
+
+ /*                second page                      */
+
+ .second {
+    height: 100vh;
+    width: 100vw;
+ }
+
+ nav {
+    width: 100vw;
+    height: 50px;
+    background-color: #51417c;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ main {
+    height: 89vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ .container {
+    border: 1px solid #808080d1;
+    width: 500px;
+    box-shadow: #3d4f5f -20px 19px 20px 0;
+    padding: 20px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.question {
+    padding-top: 20px;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.same {
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: wheat;
+    padding: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    width: 490px;
+}
+
+.last {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    
+}
+
+.last button {
+    padding: 10px;
+    width: 100px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.scrol{
+    border: 1px solid;
+    padding: 23px;
+    width: 350px;
+    height: 200px;
+    box-shadow: #3d4f5f -20px 19px 20px 0;
+}
+
+.Download{
+    width: 324px;
+}
+.onlywidth {
+    width: 150px;
+}
+
+.scrol center {
+    margin-bottom: 10px;
+}
+
+.scrol button {
+    margin-left: 20px;
+    margin-top: 17px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.lastlin {
+    border: 1px solid;
+    width: 600px;
+    height: 200px;
+    overflow: auto;
+    box-shadow: #3d4f5f -20px 19px 20px 0;
+    padding: 20px;
+    display: flex;
+    margin-top: 30px;
+}
+.lastlin span {
+    height: 27px;
+    width: 160px;
+    display: inline-block;
+    border: 1px solid;
+    
+} 
+
+.index {
+    border: 1px solid;
+    width: 50px;
+    height: 570px;
+    overflow: auto;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.indexall {
+    margin-bottom: 8.4px;
+    margin-top: 8.4px;
+    padding: 8.4px;
+}
+
+.heading {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.currect{
+    border: 1px solid;
+    width: 250px;
+    height: 570px;
+    overflow: auto;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.answersame {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 0.5px solid;
+    width: 190px;
+    display: flex;
+    justify-content: center;
+    
+}
+.yourn{
+    border: 1px solid;
+    width: 250px;
+    height: 570px;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.green {
+    border: 0.5px solid green;
+    background-color: lightgreen;
+}
+.red {   
+    border: 0.5px solid rgb(160, 0, 0);
+    background-color: rgb(250, 38, 38);
+}
+
+.certi {
+    width: 600px;
+    height: 362px;
+    border: double;
+    padding: 30px;
+}
+
+.certi h3 {
+    margin-top: 30px;
+}
+
+.degree {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+#candi {
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+.elem {
+    margin-left: 52px;
+}
+
+#cpg {
+    font-weight: 700;
+}
+
+.flex {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.butn {
+    padding: 10px;
+    width: 150px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 30px 100px 30px 100px;
+}
+
+.Section{
+    padding-top: 28px;
+    font-weight: 800;
+}
+
+.time {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#date{
+     text-decoration: underline;
+}
+
+.seal {
+ width: 120px;
+    height: 86px;
+    border: 4px double #f4b00b;
+    border-radius: 50%;
+    color: #ded5bd;
+    font-size: 10px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 18px;
+    padding-top: 28px;
+    transform: rotate(-15deg);
+    opacity: 0.85;
+    margin-bottom: -41px;
+    margin-top: -100px;
+    margin-left: 322px;
+    background-color: #b18a1e;
+    opacity: 1;
+}
+
+@media print {
+  body * { 
+    visibility: hidden; 
+  }
+  .certi, .certi * { 
+    visibility: visible; 
+  }
+  .certi { 
+    transform: rotate(90deg);
+  }
+  button, .download-btn, nav, footer { 
+    display: none !important; 
+  }
+}
+
+
+@media screen and (max-width: 500px) {
+  .box {
+    border: 0 solid;
+    border-radius: 0;
+    background-color: transparent;
+    box-shadow:none;
+    padding: 30px;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .box h1 {
+    margin: 60px 0px 60px 0px;
+  }
+  .box input, .box button {
+    margin-bottom: 35px;
+
+  }
+  .box a {
+    padding-left: 1px;
+  }
+  .same {
+    width: 300px;
+  }
+  .container {
+    width: 300px;
+  }
+  .scrol {
+    width: 275px;
+  }
+  .scrol button {
+     margin-left: 0px;
+  }
+  .onlywidth {
+    width: 135px;
+  }
+  .Download {
+    width: 278px;
+  }
+  .lastlin {
+    width: 88%;
+    height: 47vh;
+  } 
+  .answersame {
+    width: 77%;
+    font-size: 8px;
+  }
+  .heading {
+    font-size: 8px;
+  }
+  .indexall {
+    font-size: 8px;
+  }
+  .currect {
+    height: 460px;
+  }
+  .index {
+    height: 460px;
+  }
+  .yourn {
+    height: 460px;
+  }
+  .certi { 
+    
+  }
+}

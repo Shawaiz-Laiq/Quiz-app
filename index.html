@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="first" id="first">
+        <div class="box">
+            <h1>Quiz App</h1>
+            <input type="text" placeholder="User Name" id="Name" >
+            <input type="password" placeholder="password">
+            <button class="btnb" id="Login">Login</button>
+            <a href="#" id="guest">Continue as Guest</a>
+
+        </div>
+    </div>
+
+    <div class="second hidden" id="second">
+        <nav>User Name:<span id="usern"> SHAWAIZ</span></nav>
+        <main>
+            <div class="container" id="container">
+                <div class="top"><span>Quiz</span> <span id="time">Time: 60</span></div>
+                <hr>
+                <div class="question" id="question" >CSS me sabse bada heading konsa hai?</div>
+                <div class="answer">
+                <button class="a same" value="h1" id="a"></button>
+                <button class="b same" value="h2" id="b">h2</button>
+                <button class="c same" value="h3" id="c">h3</button>
+                <button class="d same" value="h4" id="d">h4</button>
+                </div>
+                <div class="last"> 
+                    <span><span id="qnumber">1</span> of 10 Question</span>
+                    <button type="button" id="btn" disabled>NEXT</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="scrol hidden" id="scrol">
+       <center> <h1>Your Score</h1></center>
+       <center> <h1 id="finalnumber">10/10</h1></center>
+        <button id="userAnswer" class="onlywidth">See Your Answers</button>
+        <button id="ReTake" class="onlywidth">ReTake</button>
+        <button id="download" class="Download">Download Your Certificate</button>
+    </div>
+    <div class=" hidden" id="lastlin">
+        <div class="index" id="index">
+            <div class="heading">index</div>
+            <!-- <div class="indexall">1</div> -->
+        </div>
+        <div class="currect" id="currect">
+            <div class="heading">Currect Option</div> 
+            <!-- <div class="answersame">Document Object Model</div> -->
+        </div>
+        <div class="yourn" id="yourn">
+            <div class="heading">Your Answer</div> 
+            <!-- <div class="answersame red">Document Object Model</div> -->
+        </div>
+    </div>
+
+    <div class="certi hidden " id="certi">
+        <center><h1>KHANZADA Open University</h1></center>
+        <hr>
+        <center><div class="Section" >Section : <span id="Section">2022-26</span></div></center>
+        <h3>This Certificate issue by KHANZADA University</h3>
+        <div>
+            <div class="degree">Degree Name : BS Computer Science</div>
+            Candinate Name : <span id="candi">_____Guest_____</span>
+        </div>
+        <div class="degree">
+            Score : <span id="cpg">4.00 CGPA</span>
+        </div>
+        <div class="degree ">
+            Subject
+            <div class="elem">HTML</div>
+            <div class="elem">CSS</div>
+            <div class="elem">JavaScript</div>
+        </div>
+        <div class="seal">KHANZADA<br>OPEN<br>UNIVERSITY</div>
+        <div class="time">
+            <div>Date :</div>
+            <div id="date"> 31 Sep 2026</div>
+        </div>
+      <div class="flex">
+       This is a computer-generated Certificate. No signature is required
+      </div>
+    </div>
+    <div class="hidden" id="down">
+        <button id="back" class="butn">back </button>
+        <button id="downn" class="butn">Print Your Certificate </button>
+       
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
